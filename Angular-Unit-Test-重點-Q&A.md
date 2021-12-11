@@ -2,7 +2,7 @@
 
 > [相關範例參考](https://github.com/JiaHongL/angular-unit-test-demo)
 
-> 寫完後，若寫知道答案，可 mail joeyou30140@gmail.com，會利用週末進行回覆。
+> 寫完後，若寫知道答案，可 mail joeyou30140@gmail.com，將會利用週末時間進行回覆。
 
 ## Q1. 如何單獨 跑某個 spec 和 跳過某個 spec ?
 
